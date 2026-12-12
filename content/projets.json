@@ -2872,9 +2872,9 @@
         "ar": "الدراسات المعمارية (الدراسة النهائية)"
       },
       "parti": {
-        "fr": "## Parti architectural\n- Bâtiment neuf R+2 desservi par de longues coursives à garde-corps en bois et métal, et des escaliers extérieurs en façade.\n- Enduit monocouche blanc rehaussé d'accents bleus, dans la tradition du Sahel tunisien.\n- Portes des salles de classe animées de rectangles colorés (jaune, bleu, rouge) qui donnent une identité à chaque classe.\n- Cour réaménagée : allées dallées, jardins plantés de palmiers, cyprès et massifs fleuris, fontaine, bancs et éclairage.\n\n## Phasage\n- Le bâtiment neuf se construit juste derrière l'existant à brise-soleil, sans interrompre la scolarité.\n- L'ancien bâtiment est démoli en fin de chantier pour libérer la cour.",
-        "en": "## Design\n- New three-storey building served by long open galleries and external staircases.\n- White render with blue accents, in the tradition of the Tunisian Sahel.\n- Classroom doors with coloured rectangles giving each class its identity.\n- Redesigned courtyard: paved walks, gardens, fountain, benches and lighting.\n\n## Phasing\n- Built behind the existing building without interrupting classes; the old building is demolished at the end.",
-        "ar": "## الفكرة المعمارية\n- مبنى جديد من طابق أرضي وطابقين بممرات خارجية طويلة ودروج على الواجهة.\n- طلاء أبيض مع لمسات زرقاء على طراز الساحل التونسي.\n- أبواب الأقسام مزينة بمستطيلات ملونة.\n- ساحة مهيأة من جديد: ممرات وحدائق ونافورة ومقاعد وإنارة.\n\n## المراحل\n- يُشيَّد خلف المبنى الحالي دون انقطاع الدراسة، ويُهدم المبنى القديم في نهاية الأشغال."
+        "fr": "## Parti architectural\n- Bâtiment neuf R+2 desservi par de longues coursives à garde-corps en bois et métal, et des escaliers extérieurs en façade.\n- Enduit monocouche blanc rehaussé d'accents bleus, dans la tradition du Sahel tunisien.\n- Portes des salles de classe animées de rectangles colorés (jaune, bleu, rouge) qui donnent une identité à chaque classe.\n- Cour réaménagée : allées dallées, jardins plantés de palmiers, cyprès et massifs fleuris, fontaine, bancs et éclairage.\n\n## Intérieurs\n- Salles de classe claires : soubassement bleu pâle, mur de fond en lames de bois, mobilier en bois clair et chaises bleues.\n- Laboratoires de sciences avec paillasses, rangements et armoires reprenant le motif des rectangles colorés des portes.\n\n## Phasage\n- Le bâtiment neuf se construit juste derrière l'existant à brise-soleil, sans interrompre la scolarité.\n- L'ancien bâtiment est démoli en fin de chantier pour libérer la cour.",
+        "en": "## Design\n- New three-storey building served by long open galleries and external staircases.\n- White render with blue accents, in the tradition of the Tunisian Sahel.\n- Classroom doors with coloured rectangles giving each class its identity.\n- Redesigned courtyard: paved walks, gardens, fountain, benches and lighting.\n\n## Interiors\n- Bright classrooms with pale blue dado, wood-slat back wall and light wood furniture.\n- Science labs with benches and cabinets echoing the coloured-rectangle doors.\n\n## Phasing\n- Built behind the existing building without interrupting classes; the old building is demolished at the end.",
+        "ar": "## الفكرة المعمارية\n- مبنى جديد من طابق أرضي وطابقين بممرات خارجية طويلة ودروج على الواجهة.\n- طلاء أبيض مع لمسات زرقاء على طراز الساحل التونسي.\n- أبواب الأقسام مزينة بمستطيلات ملونة.\n- ساحة مهيأة من جديد: ممرات وحدائق ونافورة ومقاعد وإنارة.\n\n## الفضاءات الداخلية\n- أقسام مضيئة بأثاث خشبي فاتح وجدار خلفي من الألواح الخشبية.\n- مخابر علوم بخزائن تستعيد زخرفة المستطيلات الملونة.\n\n## المراحل\n- يُشيَّد خلف المبنى الحالي دون انقطاع الدراسة، ويُهدم المبنى القديم في نهاية الأشغال."
       },
       "bioclimatique": {
         "fr": "- Coursives et débords de toiture qui protègent les façades du soleil direct.\n- Salles de classe traversantes, favorables à la ventilation naturelle.\n- Cour plantée qui rafraîchit l'air et apporte de l'ombre.",
@@ -2892,7 +2892,14 @@
         "/images/uploads/lycee-hammam-sousse-07.jpg",
         "/images/uploads/lycee-hammam-sousse-08.jpg",
         "/images/uploads/lycee-hammam-sousse-11.jpg",
-        "/images/uploads/lycee-hammam-sousse-12.jpg"
+        "/images/uploads/lycee-hammam-sousse-12.jpg",
+        "/images/uploads/lycee-hammam-sousse-i05.jpg",
+        "/images/uploads/lycee-hammam-sousse-i06.jpg",
+        "/images/uploads/lycee-hammam-sousse-i07.jpg",
+        "/images/uploads/lycee-hammam-sousse-i04.jpg",
+        "/images/uploads/lycee-hammam-sousse-i01.jpg",
+        "/images/uploads/lycee-hammam-sousse-i02.jpg",
+        "/images/uploads/lycee-hammam-sousse-i03.jpg"
       ],
       "plans": [],
       "avant_apres": [],
