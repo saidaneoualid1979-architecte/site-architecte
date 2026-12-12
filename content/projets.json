@@ -2845,6 +2845,271 @@
         "images2/136.jpg"
       ],
       "id": "leisure"
+    },
+    {
+      "id": "lycee-hammam-sousse",
+      "annee": 2026,
+      "annee_affichee": "",
+      "categorie": "pub",
+      "vedette": 0,
+      "titre": {
+        "fr": "Réaménagement du lycée de Hammam Sousse (1ère tranche)",
+        "en": "Redevelopment of Hammam Sousse secondary school (phase 1)",
+        "ar": "إعادة تهيئة معهد حمام سوسة (القسط الأول)"
+      },
+      "lieu": {
+        "fr": "Hammam Sousse",
+        "en": "Hammam Sousse",
+        "ar": "حمام سوسة"
+      },
+      "resume": {
+        "fr": "Un nouveau bâtiment R+2 construit juste derrière l'existant, sans interrompre la scolarité. L'ancien bâtiment à brise-soleil n'est démoli qu'en fin de chantier.",
+        "en": "A new three-storey building constructed just behind the existing one, without interrupting classes. The old building with sun-breakers is only demolished at the end of the works.",
+        "ar": "مبنى جديد من طابق أرضي وطابقين يُشيَّد خلف المبنى الحالي دون انقطاع الدراسة، ولا يُهدم المبنى القديم ذو كاسرات الشمس إلا في نهاية الأشغال."
+      },
+      "maitre_ouvrage": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "surface": "",
+      "statut": {
+        "fr": "En cours",
+        "en": "In progress",
+        "ar": "في طور الإنجاز"
+      },
+      "mission": {
+        "fr": "Études architecturales (APD)",
+        "en": "Architectural design (detailed design)",
+        "ar": "الدراسات المعمارية (الدراسة النهائية)"
+      },
+      "parti": {
+        "fr": "Façades en enduit monocouche blanc rehaussé d'accents bleus ; portes de classes animées de rectangles colorés.",
+        "en": "White single-coat render façades with blue accents; classroom doors enlivened by coloured rectangles.",
+        "ar": "واجهات بطلاء أحادي الطبقة أبيض مع لمسات زرقاء، وأبواب أقسام مزينة بمستطيلات ملونة."
+      },
+      "bioclimatique": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "images": [],
+      "plans": [],
+      "avant_apres": [],
+      "existant": [],
+      "facades_existantes": []
+    },
+    {
+      "id": "centre-admin-enfidha",
+      "annee": 2026,
+      "annee_affichee": "",
+      "categorie": "eco",
+      "vedette": 0,
+      "titre": {
+        "fr": "Centre administratif à Enfidha",
+        "en": "Administrative centre in Enfidha",
+        "ar": "مركز إداري بالنفيضة"
+      },
+      "lieu": {
+        "fr": "Enfidha",
+        "en": "Enfidha",
+        "ar": "النفيضة"
+      },
+      "resume": {
+        "fr": "Un immeuble de bureaux sur sous-sol, rez-de-chaussée et deux étages, implanté face au rond-point d'un nouveau lotissement.",
+        "en": "An office building with a basement, ground floor and two upper floors, facing the roundabout of a new subdivision.",
+        "ar": "مبنى مكاتب يتكون من طابق سفلي وطابق أرضي وطابقين، يقع قبالة المفترق الدائري لتقسيم جديد."
+      },
+      "maitre_ouvrage": {
+        "fr": "Promoteur immobilier privé",
+        "en": "Private property developer",
+        "ar": "باعث عقاري خاص"
+      },
+      "surface": "",
+      "statut": {
+        "fr": "En étude",
+        "en": "In design",
+        "ar": "في طور الدراسة"
+      },
+      "mission": {
+        "fr": "Étude de faisabilité et dossier de permis de bâtir",
+        "en": "Feasibility study and building permit application",
+        "ar": "دراسة الجدوى وملف رخصة البناء"
+      },
+      "parti": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "bioclimatique": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "images": [],
+      "plans": [],
+      "avant_apres": [],
+      "existant": [],
+      "facades_existantes": []
+    },
+    {
+      "id": "auberge-rehabilitation",
+      "annee": 2026,
+      "annee_affichee": "",
+      "categorie": "loi",
+      "vedette": 0,
+      "titre": {
+        "fr": "Réhabilitation d'un ancien hôtel en petite auberge",
+        "en": "Conversion of a former hotel into a small inn",
+        "ar": "إعادة تأهيل نزل قديم إلى نزل صغير"
+      },
+      "lieu": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "resume": {
+        "fr": "Nouvelle distribution verticale (escalier neuf et ascenseur), nouvelle façade sur rue et décoration intérieure complète.",
+        "en": "New vertical circulation (new staircase and lift), a new street façade and full interior design.",
+        "ar": "توزيع عمودي جديد (درج جديد ومصعد)، واجهة جديدة على الشارع وديكور داخلي كامل."
+      },
+      "maitre_ouvrage": {
+        "fr": "Promoteur immobilier privé",
+        "en": "Private property developer",
+        "ar": "باعث عقاري خاص"
+      },
+      "surface": "",
+      "statut": {
+        "fr": "En étude",
+        "en": "In design",
+        "ar": "في طور الدراسة"
+      },
+      "mission": {
+        "fr": "Études, décoration intérieure et suivi des travaux",
+        "en": "Design, interior design and site supervision",
+        "ar": "الدراسات والديكور الداخلي ومتابعة الأشغال"
+      },
+      "parti": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "bioclimatique": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "images": [],
+      "plans": [],
+      "avant_apres": [],
+      "existant": [],
+      "facades_existantes": []
+    },
+    {
+      "id": "epicerie-messaadine",
+      "annee": 2026,
+      "annee_affichee": "",
+      "categorie": "int",
+      "vedette": 0,
+      "titre": {
+        "fr": "Réaménagement d'une épicerie fine",
+        "en": "Fit-out of a delicatessen",
+        "ar": "إعادة تهيئة محل بقالة راقية"
+      },
+      "lieu": {
+        "fr": "Messaadine, Sousse",
+        "en": "Messaadine, Sousse",
+        "ar": "مساكن، سوسة"
+      },
+      "resume": {
+        "fr": "Un commerce de proximité réorganisé par univers de produits, en conservant le sol en carrelage blanc et le plafond à caissons en bois.",
+        "en": "A neighbourhood shop reorganised by product area, keeping the white tiled floor and the wooden coffered ceiling.",
+        "ar": "محل تجاري أعيد تنظيمه حسب أصناف المنتجات، مع الحفاظ على الأرضية البيضاء والسقف الخشبي ذي الصناديق."
+      },
+      "maitre_ouvrage": {
+        "fr": "Client privé",
+        "en": "Private client",
+        "ar": "حريف خاص"
+      },
+      "surface": "",
+      "statut": {
+        "fr": "Réalisé",
+        "en": "Completed",
+        "ar": "منجز"
+      },
+      "mission": {
+        "fr": "Conception, rendus 3D et plans de menuiserie",
+        "en": "Design, 3D renderings and joinery drawings",
+        "ar": "التصميم والصور ثلاثية الأبعاد ومخططات النجارة"
+      },
+      "parti": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "bioclimatique": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "images": [],
+      "plans": [],
+      "avant_apres": [],
+      "existant": [],
+      "facades_existantes": []
+    },
+    {
+      "id": "immeuble-r3-uba",
+      "annee": 2026,
+      "annee_affichee": "",
+      "categorie": "hab",
+      "vedette": 0,
+      "titre": {
+        "fr": "Immeuble R+3 à usage mixte",
+        "en": "Four-storey mixed-use building",
+        "ar": "عمارة متعددة الاستعمالات (طابق أرضي + 3)"
+      },
+      "lieu": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "resume": {
+        "fr": "Un immeuble sur un lot d'angle donnant sur deux rues, jumelé côté immeuble voisin et en retrait côté maison.",
+        "en": "A building on a plot facing two streets, attached on the side of the neighbouring building and set back on the side of the house.",
+        "ar": "عمارة على قطعة مطلة على نهجين، ملتصقة من جهة العمارة المجاورة ومتراجعة من جهة المنزل."
+      },
+      "maitre_ouvrage": {
+        "fr": "Client privé",
+        "en": "Private client",
+        "ar": "حريف خاص"
+      },
+      "surface": "",
+      "statut": {
+        "fr": "Permis de bâtir déposé",
+        "en": "Building permit submitted",
+        "ar": "ملف رخصة البناء مودع"
+      },
+      "mission": {
+        "fr": "Dossier de permis de bâtir",
+        "en": "Building permit application",
+        "ar": "ملف رخصة البناء"
+      },
+      "parti": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "bioclimatique": {
+        "fr": "",
+        "en": "",
+        "ar": ""
+      },
+      "images": [],
+      "plans": [],
+      "avant_apres": [],
+      "existant": [],
+      "facades_existantes": []
     }
   ]
 }
