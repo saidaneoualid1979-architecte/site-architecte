@@ -2977,9 +2977,9 @@
         "ar": "إعادة تأهيل نزل أم الخير"
       },
       "lieu": {
-        "fr": "",
-        "en": "",
-        "ar": ""
+        "fr": "Sousse, quartier de la Corniche",
+        "en": "Sousse, Corniche district",
+        "ar": "سوسة، حي الكورنيش"
       },
       "resume": {
         "fr": "La transformation d'un ancien hôtel de sept niveaux en petite auberge : nouvelle façade sur rue, escalier et ascenseur neufs, terrasse sur le toit et intérieurs aux tons chaleureux.",
@@ -3022,6 +3022,14 @@
         "/images/uploads/hotel-om-elkhir-suite.jpg"
       ],
       "plans": [
+        {
+          "image": "/images/uploads/hotel-om-elkhir-situation.jpg",
+          "legende": {
+            "fr": "Plan de situation, près du boulevard de la Corniche",
+            "en": "Location plan, near the Corniche boulevard",
+            "ar": "مخطط الموقع قرب شارع الكورنيش"
+          }
+        },
         {
           "image": "/images/uploads/hotel-om-elkhir-facade-fa02.jpg",
           "legende": {
