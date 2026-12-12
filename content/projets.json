@@ -2972,9 +2972,9 @@
       "categorie": "loi",
       "vedette": 0,
       "titre": {
-        "fr": "Réhabilitation d'un ancien hôtel en petite auberge",
-        "en": "Conversion of a former hotel into a small inn",
-        "ar": "إعادة تأهيل نزل قديم إلى نزل صغير"
+        "fr": "Réhabilitation de l'hôtel Om Elkhir",
+        "en": "Refurbishment of the Om Elkhir hotel",
+        "ar": "إعادة تأهيل نزل أم الخير"
       },
       "lieu": {
         "fr": "",
@@ -2982,9 +2982,9 @@
         "ar": ""
       },
       "resume": {
-        "fr": "Nouvelle distribution verticale (escalier neuf et ascenseur), nouvelle façade sur rue et décoration intérieure complète.",
-        "en": "New vertical circulation (new staircase and lift), a new street façade and full interior design.",
-        "ar": "توزيع عمودي جديد (درج جديد ومصعد)، واجهة جديدة على الشارع وديكور داخلي كامل."
+        "fr": "La transformation d'un ancien hôtel de sept niveaux en petite auberge : nouvelle façade sur rue, escalier et ascenseur neufs, terrasse sur le toit et intérieurs aux tons chaleureux.",
+        "en": "Turning a former seven-storey hotel into a small inn: a new street façade, new stair and lift, a roof terrace and warm-toned interiors.",
+        "ar": "تحويل نزل قديم من سبعة طوابق إلى نزل صغير: واجهة جديدة على الشارع، درج ومصعد جديدان، سطح مهيأ وفضاءات داخلية بألوان دافئة."
       },
       "maitre_ouvrage": {
         "fr": "Promoteur immobilier privé",
@@ -2993,9 +2993,9 @@
       },
       "surface": "",
       "statut": {
-        "fr": "En étude",
-        "en": "In design",
-        "ar": "في طور الدراسة"
+        "fr": "Esquisse",
+        "en": "Sketch design",
+        "ar": "دراسة أولية"
       },
       "mission": {
         "fr": "Études, décoration intérieure et suivi des travaux",
@@ -3003,17 +3003,34 @@
         "ar": "الدراسات والديكور الداخلي ومتابعة الأشغال"
       },
       "parti": {
-        "fr": "",
-        "en": "",
-        "ar": ""
+        "fr": "## Façade sur rue\n- Enduit à la chaux blanc cassé et cadres en béton architectonique autour des baies.\n- Brise-soleil verticaux en bois devant les fenêtres, garde-corps en verre et menuiseries aluminium gris anthracite.\n- Socle en pierre au rez-de-chaussée, auvent et pergola en aluminium sur la terrasse du dernier niveau.\n\n## Distribution\n- Tous les escaliers existants sont démolis et remplacés par un escalier neuf ; un ascenseur dessert désormais tous les niveaux.\n\n## Intérieurs\n- Réception à comptoir arrondi, salons d'attente et couloirs aux tons beige et sable, éclairage indirect.\n- Chambres et suites aux accents moutarde, têtes de lit rétroéclairées, touches de vert.",
+        "en": "## Street façade\n- Off-white lime render, architectural concrete frames, vertical timber sun-breakers, glass balustrades and anthracite aluminium joinery.\n- Stone base on the ground floor, aluminium canopy and pergola on the top terrace.\n\n## Circulation\n- All existing stairs are replaced by a new staircase; a lift now serves every level.\n\n## Interiors\n- Rounded reception desk, lounges and corridors in beige tones with indirect lighting.\n- Rooms and suites with mustard accents and backlit headboards.",
+        "ar": "## الواجهة على الشارع\n- طلاء بالجير أبيض مكسور، إطارات من الخرسانة المعمارية، كاسرات شمس خشبية عمودية، درابزين زجاجي ونجارة ألمنيوم رمادية.\n- قاعدة حجرية في الطابق الأرضي ومظلة ألمنيوم على السطح.\n\n## التوزيع\n- تعويض كل الدروج القديمة بدرج جديد وإضافة مصعد يخدم كل الطوابق.\n\n## الفضاءات الداخلية\n- استقبال بمكتب دائري وصالونات وممرات بألوان دافئة وإضاءة غير مباشرة.\n- غرف وأجنحة بلمسات خردلية."
       },
       "bioclimatique": {
-        "fr": "",
-        "en": "",
-        "ar": ""
+        "fr": "- Brise-soleil verticaux en bois qui filtrent le soleil sur la façade.\n- Enduit à la chaux, matériau respirant.\n- Éclairage LED indirect dans les espaces communs et les chambres.",
+        "en": "- Vertical timber sun-breakers filtering sunlight on the façade.\n- Breathable lime render.\n- Indirect LED lighting.",
+        "ar": "- كاسرات شمس خشبية تصفي أشعة الشمس.\n- طلاء بالجير يسمح بتنفس الجدران.\n- إضاءة LED غير مباشرة."
       },
-      "images": [],
-      "plans": [],
+      "images": [
+        "/images/uploads/hotel-om-elkhir-insertion.jpg",
+        "/images/uploads/hotel-om-elkhir-reception.jpg",
+        "/images/uploads/hotel-om-elkhir-accueil.jpg",
+        "/images/uploads/hotel-om-elkhir-salon-couloir.jpg",
+        "/images/uploads/hotel-om-elkhir-chambre.jpg",
+        "/images/uploads/hotel-om-elkhir-chambre-salon.jpg",
+        "/images/uploads/hotel-om-elkhir-suite.jpg"
+      ],
+      "plans": [
+        {
+          "image": "/images/uploads/hotel-om-elkhir-facade-fa02.jpg",
+          "legende": {
+            "fr": "Façade sur rue, élévation projetée",
+            "en": "Street façade, proposed elevation",
+            "ar": "الواجهة على الشارع، الحالة المقترحة"
+          }
+        }
+      ],
       "avant_apres": [],
       "existant": [],
       "facades_existantes": []
