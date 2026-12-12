@@ -2899,21 +2899,21 @@
         "ar": "مركز إداري بالنفيضة"
       },
       "lieu": {
-        "fr": "Enfidha",
-        "en": "Enfidha",
-        "ar": "النفيضة"
+        "fr": "Enfidha, zone industrielle",
+        "en": "Enfidha, industrial zone",
+        "ar": "النفيضة، المنطقة الصناعية"
       },
       "resume": {
-        "fr": "Un immeuble de bureaux sur sous-sol, rez-de-chaussée et deux étages, implanté face au rond-point d'un nouveau lotissement.",
-        "en": "An office building with a basement, ground floor and two upper floors, facing the roundabout of a new subdivision.",
-        "ar": "مبنى مكاتب يتكون من طابق سفلي وطابق أرضي وطابقين، يقع قبالة المفترق الدائري لتقسيم جديد."
+        "fr": "Deux blocs de bureaux R+2 sur sous-sol, reliés par un centre de vie vitré, à l'angle du rond-point d'entrée du lotissement.",
+        "en": "Two three-storey office blocks over a basement, linked by a glazed central atrium, at the corner of the subdivision's entrance roundabout.",
+        "ar": "كتلتان للمكاتب من طابق أرضي وطابقين فوق طابق سفلي، يربط بينهما فضاء مركزي بلوري، عند زاوية المفترق الدائري لمدخل التقسيم."
       },
       "maitre_ouvrage": {
         "fr": "Promoteur immobilier privé",
         "en": "Private property developer",
         "ar": "باعث عقاري خاص"
       },
-      "surface": "",
+      "surface": "Terrain 2 301 m² · emprise ≈ 1 070 m²",
       "statut": {
         "fr": "En étude",
         "en": "In design",
@@ -2925,16 +2925,20 @@
         "ar": "دراسة الجدوى وملف رخصة البناء"
       },
       "parti": {
-        "fr": "",
-        "en": "",
-        "ar": ""
+        "fr": "## Organisation\n- Deux blocs de bureaux reliés par un centre de vie vitré, traversé par des passerelles aux 1er et 2e étages.\n- Bureaux en façade et open-spaces, deux noyaux d'escalier et d'ascenseurs, accueil au rez-de-chaussée.\n- Sous-sol de stationnement à −3,30 m, accessible par une rampe depuis la limite nord.\n\n## Gabarit\n- Hauteur à l'acrotère 11,80 m ; rez-de-chaussée de 4,00 m, étages de 3,30 m.\n- Reculs de 7,00 m sur les quatre limites, CES ≈ 0,47.",
+        "en": "## Layout\n- Two office blocks linked by a glazed atrium crossed by footbridges on the 1st and 2nd floors.\n- Offices on the façades, open-plan spaces, two stair and lift cores, reception on the ground floor.\n- Basement car park at −3.30 m, reached by a ramp from the north boundary.\n\n## Massing\n- 11.80 m to the parapet; 7.00 m setbacks on all four boundaries.",
+        "ar": "## التنظيم\n- كتلتان للمكاتب يربط بينهما فضاء مركزي بلوري تعبره ممرات في الطابقين الأول والثاني.\n- مكاتب على الواجهات، نواتان للدرج والمصاعد، واستقبال في الطابق الأرضي.\n- طابق سفلي للوقوف تصل إليه منحدرة من الحد الشمالي.\n\n## الحجم\n- ارتفاع 11,80 م وتراجعات بـ 7,00 م على الحدود الأربعة."
       },
       "bioclimatique": {
-        "fr": "",
-        "en": "",
-        "ar": ""
+        "fr": "- Centre de vie vitré qui apporte la lumière naturelle au cœur du bâtiment.\n- Toiture en dalle ouverte au-dessus des passerelles, favorable à la ventilation.",
+        "en": "- Glazed atrium bringing daylight into the heart of the building.\n- Open slab roof above the footbridges, helping ventilation.",
+        "ar": "- فضاء مركزي بلوري يُدخل الضوء الطبيعي إلى قلب المبنى.\n- سقف مفتوح فوق الممرات يساعد على التهوئة."
       },
-      "images": [],
+      "images": [
+        "/images/uploads/enfidha-rond-point.jpg",
+        "/images/uploads/enfidha-vue-aerienne.jpg",
+        "/images/uploads/enfidha-centre-de-vie.jpg"
+      ],
       "plans": [],
       "avant_apres": [],
       "existant": [],
@@ -3010,9 +3014,9 @@
         "ar": "مساكن، سوسة"
       },
       "resume": {
-        "fr": "Un commerce de proximité réorganisé par univers de produits, en conservant le sol en carrelage blanc et le plafond à caissons en bois.",
-        "en": "A neighbourhood shop reorganised by product area, keeping the white tiled floor and the wooden coffered ceiling.",
-        "ar": "محل تجاري أعيد تنظيمه حسب أصناف المنتجات، مع الحفاظ على الأرضية البيضاء والسقف الخشبي ذي الصناديق."
+        "fr": "Une épicerie fine repensée rayon par rayon : linéaires en bois, cadres lumineux LED, signalétique en tête de chaque rayon et vente en vrac dans 100 tiroirs.",
+        "en": "A delicatessen redesigned aisle by aisle: wooden shelving, LED light frames, signage above each aisle and bulk sales from 100 drawers.",
+        "ar": "بقالة راقية أعيد تصميمها رفًّا برفّ: رفوف خشبية، إطارات مضيئة بتقنية LED، لافتة فوق كل رف وبيع بالتفصيل في 100 درج."
       },
       "maitre_ouvrage": {
         "fr": "Client privé",
@@ -3026,22 +3030,120 @@
         "ar": "منجز"
       },
       "mission": {
-        "fr": "Conception, rendus 3D et plans de menuiserie",
-        "en": "Design, 3D renderings and joinery drawings",
-        "ar": "التصميم والصور ثلاثية الأبعاد ومخططات النجارة"
+        "fr": "Conception, maquette 3D, images de synthèse et dossier de menuiserie",
+        "en": "Design, 3D model, renderings and joinery package",
+        "ar": "التصميم والمجسم ثلاثي الأبعاد والصور التركيبية وملف النجارة"
       },
       "parti": {
-        "fr": "",
-        "en": "",
-        "ar": ""
+        "fr": "## Aménagement intérieur\n- Linéaires en bois, cadres lumineux LED et signalétique en tête de chaque rayon.\n- Circulation claire de l'entrée à tourniquet jusqu'aux caisses en chêne cannelé, sortie à double porte.\n- Rayons : bakery et chips, épices et herbes, fruits secs, épices fines, promotions, épicerie sucrée, gondoles centrales, entretien, lait et frais.\n\n## Vente en vrac\n- 100 tiroirs sur coulisses à sortie totale, en 4 blocs de 25 (épices et herbes, fruits secs, épices fines sur deux faces).\n- Jusqu'à 15 kg par tiroir, produits lourds en bas, légers en haut ; le vendeur sert le client par une trappe guillotine.\n\n## Façade\n- Relooking de la façade pour signaler l'épicerie depuis la rue, de jour comme de nuit : bandeau en lames de bois, enseigne lumineuse, vitrines thématiques.",
+        "en": "## Interior\n- Wooden shelving, LED light frames and signage above each aisle.\n- Clear circulation from the turnstile entrance to the fluted oak checkouts.\n\n## Bulk sales\n- 100 full-extension drawers in 4 blocks of 25 (spices and herbs, dried fruit, fine spices).\n\n## Façade\n- Facelift so the shop stands out from the street by day and by night.",
+        "ar": "## التهيئة الداخلية\n- رفوف خشبية وإطارات مضيئة ولافتة فوق كل رف.\n- مسار واضح من المدخل إلى صناديق الدفع.\n\n## البيع بالتفصيل\n- 100 درج منزلق في 4 كتل من 25 درجًا.\n\n## الواجهة\n- تجديد الواجهة لتظهر البقالة من الشارع نهارًا وليلًا."
       },
       "bioclimatique": {
-        "fr": "",
-        "en": "",
-        "ar": ""
+        "fr": "- Éclairage LED intégré aux linéaires et aux enseignes.\n- Sol en carrelage blanc et plafond à caissons en bois existants conservés.",
+        "en": "- LED lighting built into shelving and signs.\n- Existing white tiled floor and wooden coffered ceiling kept.",
+        "ar": "- إضاءة LED مدمجة في الرفوف واللافتات.\n- الحفاظ على الأرضية والسقف الخشبي الموجودين."
       },
-      "images": [],
+      "images": [
+        "/images/uploads/epicerie-nacer-facade-jour.jpg",
+        "/images/uploads/epicerie-nacer-epices-fines.jpg",
+        "/images/uploads/epicerie-nacer-bakery.jpg",
+        "/images/uploads/epicerie-nacer-epices-herbes.jpg",
+        "/images/uploads/epicerie-nacer-fruits-secs.jpg",
+        "/images/uploads/epicerie-nacer-gondoles.jpg",
+        "/images/uploads/epicerie-nacer-sucre.jpg",
+        "/images/uploads/epicerie-nacer-entretien.jpg",
+        "/images/uploads/epicerie-nacer-facade-nuit.jpg"
+      ],
       "plans": [],
+      "avant_apres": [],
+      "existant": [],
+      "facades_existantes": []
+    },
+    {
+      "id": "paris-building",
+      "annee": 2026,
+      "annee_affichee": "",
+      "categorie": "hab",
+      "vedette": 0,
+      "titre": {
+        "fr": "Immeuble de bureaux R+3 « Paris Building »",
+        "en": "Four-storey office building “Paris Building”",
+        "ar": "عمارة مكاتب (طابق أرضي + 3) « باريس بيلدينغ »"
+      },
+      "lieu": {
+        "fr": "Sousse, centre-ville",
+        "en": "Sousse, city centre",
+        "ar": "سوسة، وسط المدينة"
+      },
+      "resume": {
+        "fr": "Un immeuble d'angle de bureaux et de commerces, sur sous-sol de stationnement, à la façade d'inspiration haussmannienne.",
+        "en": "A corner office and retail building over a basement car park, with a Haussmann-inspired façade.",
+        "ar": "عمارة زاوية للمكاتب والمحلات التجارية فوق طابق سفلي للوقوف، بواجهة مستوحاة من الطراز الهوسماني."
+      },
+      "maitre_ouvrage": {
+        "fr": "Client privé",
+        "en": "Private client",
+        "ar": "حريف خاص"
+      },
+      "surface": "1 806 m² couverts",
+      "statut": {
+        "fr": "Permis de bâtir",
+        "en": "Building permit",
+        "ar": "رخصة البناء"
+      },
+      "mission": {
+        "fr": "Conception et dossier de permis de bâtir",
+        "en": "Design and building permit application",
+        "ar": "التصميم وملف رخصة البناء"
+      },
+      "parti": {
+        "fr": "## Parti architectural\n- Le bâtiment suit les deux alignements de la parcelle d'angle ; le pan coupé marque l'entrée et libère la vue au carrefour.\n- Un noyau central d'escalier et d'ascenseur dessert tous les niveaux, du parking à la terrasse.\n- Sous-sol : stationnement. Rez-de-chaussée : deux commerces sur rue, hall et services communs. 1er et 2e étages : trois plateaux de bureaux indépendants par niveau. 3e étage : bureaux en retrait, entourés de terrasses.\n\n## Image architecturale\n- Soubassement en vitrines commerciales encadrées de menuiseries noires.\n- Corps rythmé par des balcons à balustres et une travée centrale à pilastres sombres et fenêtres à ferronnerie.\n- Couronnement : corniche, balustrade et piliers à pommeaux.",
+        "en": "## Design\n- The building follows both street lines of the corner plot; the cut corner marks the entrance.\n- A central stair and lift core serves every level, from the car park to the roof.\n- Basement parking, two shops and a lobby on the ground floor, independent office suites on the upper floors, a set-back top floor with terraces.\n\n## Façade\n- Shop windows framed in black joinery, balconies with balusters, a cornice and balustrade on top.",
+        "ar": "## الفكرة المعمارية\n- يتبع المبنى خطي التصفيف للقطعة الزاوية، ويبرز الركن المشطوف المدخل.\n- نواة مركزية للدرج والمصعد تخدم كل الطوابق.\n- وقوف في الطابق السفلي، محلان وبهو في الطابق الأرضي، وفضاءات مكاتب مستقلة في الطوابق العليا.\n\n## الواجهة\n- واجهات تجارية بإطارات سوداء، شرفات بدرابزين، وكورنيش في الأعلى."
+      },
+      "bioclimatique": {
+        "fr": "- Chaque bureau dispose d'une ouverture sur façade et de la ventilation naturelle.\n- Balcons et encadrements profonds qui protègent les vitrages du soleil direct.\n- Éclairage LED, robinetterie économe ; terrasse prête pour capteurs solaires et panneaux photovoltaïques.",
+        "en": "- Every office has a window and natural ventilation.\n- Balconies and deep reveals shade the glazing.\n- LED lighting; roof ready for solar panels.",
+        "ar": "- لكل مكتب نافذة على الواجهة وتهوئة طبيعية.\n- الشرفات تحمي الزجاج من الشمس المباشرة.\n- إضاءة LED وسطح جاهز للألواح الشمسية."
+      },
+      "images": [
+        "/images/uploads/paris-building-facade.jpg"
+      ],
+      "plans": [
+        {
+          "image": "/images/uploads/paris-building-plan-masse.jpg",
+          "legende": {
+            "fr": "Plan de masse",
+            "en": "Site plan",
+            "ar": "مخطط الموقع"
+          }
+        },
+        {
+          "image": "/images/uploads/paris-building-plan-rdc.jpg",
+          "legende": {
+            "fr": "Plan du rez-de-chaussée",
+            "en": "Ground floor plan",
+            "ar": "مخطط الطابق الأرضي"
+          }
+        },
+        {
+          "image": "/images/uploads/paris-building-plan-1er.jpg",
+          "legende": {
+            "fr": "Plan du 1er étage",
+            "en": "First floor plan",
+            "ar": "مخطط الطابق الأول"
+          }
+        },
+        {
+          "image": "/images/uploads/paris-building-coupe.jpg",
+          "legende": {
+            "fr": "Coupe A-A",
+            "en": "Section A-A",
+            "ar": "المقطع أ-أ"
+          }
+        }
+      ],
       "avant_apres": [],
       "existant": [],
       "facades_existantes": []
