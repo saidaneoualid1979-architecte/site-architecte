@@ -3067,9 +3067,9 @@
       "categorie": "hab",
       "vedette": 0,
       "titre": {
-        "fr": "Immeuble de bureaux R+3 « Paris Building »",
-        "en": "Four-storey office building “Paris Building”",
-        "ar": "عمارة مكاتب (طابق أرضي + 3) « باريس بيلدينغ »"
+        "fr": "Immeuble R+3 « Paris Building »",
+        "en": "Four-storey building “Paris Building”",
+        "ar": "عمارة (طابق أرضي + 3) « باريس بيلدينغ »"
       },
       "lieu": {
         "fr": "Sousse, centre-ville",
@@ -3077,9 +3077,9 @@
         "ar": "سوسة، وسط المدينة"
       },
       "resume": {
-        "fr": "Un immeuble d'angle de bureaux et de commerces, sur sous-sol de stationnement, à la façade d'inspiration haussmannienne.",
-        "en": "A corner office and retail building over a basement car park, with a Haussmann-inspired façade.",
-        "ar": "عمارة زاوية للمكاتب والمحلات التجارية فوق طابق سفلي للوقوف، بواجهة مستوحاة من الطراز الهوسماني."
+        "fr": "Un immeuble d'angle de bureaux et de commerces en zone UBA, sur sous-sol de stationnement, à la façade d'inspiration haussmannienne.",
+        "en": "A corner office and retail building in a mixed-use zone, over a basement car park, with a Haussmann-inspired façade.",
+        "ar": "عمارة زاوية للمكاتب والمحلات التجارية في منطقة متعددة الاستعمالات، فوق طابق سفلي للوقوف، بواجهة مستوحاة من الطراز الهوسماني."
       },
       "maitre_ouvrage": {
         "fr": "Client privé",
@@ -3088,9 +3088,9 @@
       },
       "surface": "1 806 m² couverts",
       "statut": {
-        "fr": "Permis de bâtir",
-        "en": "Building permit",
-        "ar": "رخصة البناء"
+        "fr": "Permis de bâtir déposé",
+        "en": "Building permit submitted",
+        "ar": "ملف رخصة البناء مودع"
       },
       "mission": {
         "fr": "Conception et dossier de permis de bâtir",
@@ -3144,59 +3144,6 @@
           }
         }
       ],
-      "avant_apres": [],
-      "existant": [],
-      "facades_existantes": []
-    },
-    {
-      "id": "immeuble-r3-uba",
-      "annee": 2026,
-      "annee_affichee": "",
-      "categorie": "hab",
-      "vedette": 0,
-      "titre": {
-        "fr": "Immeuble R+3 à usage mixte",
-        "en": "Four-storey mixed-use building",
-        "ar": "عمارة متعددة الاستعمالات (طابق أرضي + 3)"
-      },
-      "lieu": {
-        "fr": "",
-        "en": "",
-        "ar": ""
-      },
-      "resume": {
-        "fr": "Un immeuble sur un lot d'angle donnant sur deux rues, jumelé côté immeuble voisin et en retrait côté maison.",
-        "en": "A building on a plot facing two streets, attached on the side of the neighbouring building and set back on the side of the house.",
-        "ar": "عمارة على قطعة مطلة على نهجين، ملتصقة من جهة العمارة المجاورة ومتراجعة من جهة المنزل."
-      },
-      "maitre_ouvrage": {
-        "fr": "Client privé",
-        "en": "Private client",
-        "ar": "حريف خاص"
-      },
-      "surface": "",
-      "statut": {
-        "fr": "Permis de bâtir déposé",
-        "en": "Building permit submitted",
-        "ar": "ملف رخصة البناء مودع"
-      },
-      "mission": {
-        "fr": "Dossier de permis de bâtir",
-        "en": "Building permit application",
-        "ar": "ملف رخصة البناء"
-      },
-      "parti": {
-        "fr": "",
-        "en": "",
-        "ar": ""
-      },
-      "bioclimatique": {
-        "fr": "",
-        "en": "",
-        "ar": ""
-      },
-      "images": [],
-      "plans": [],
       "avant_apres": [],
       "existant": [],
       "facades_existantes": []
