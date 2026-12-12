@@ -47,7 +47,7 @@
       "id": "ECOLE PRIMAIRE EL EZDIHAR - ZAWIA SOUSSE"
     },
     {
-      "vedette": 2,
+      "vedette": 8,
       "titre": {
         "fr": "REAMENAGEMENT D'UN LOCAL DE SERVICE A AKOUDA"
       },
@@ -347,7 +347,7 @@
         "en": "Built",
         "ar": "منجز"
       },
-      "vedette": 3,
+      "vedette": 7,
       "parti": {
         "fr": "Concevoir un bâtiment qui place le confort de ses usagers au centre du projet, grâce à la végétation et aux plans d'eau.",
         "en": "To design a building that puts the comfort of its users at the heart of the project, using vegetation and water features.",
@@ -439,7 +439,7 @@
         "en": "Completed project",
         "ar": "مشروع منجز"
       },
-      "vedette": 4,
+      "vedette": 0,
       "parti": {
         "fr": "La fonction du projet suggère un large éventail d'activités : résidentielles, de loisirs et de divertissement. L'architecture organique est à l'origine de son expression, par la plastique de certaines parties de l'enveloppe extérieure, mais aussi par le rythme de sa structure et de sa volumétrie, afin de s'intégrer dans l'environnement et la nature de Hergla.\n\nLa forme de base du projet s'inspire d'un grand poisson, sur lequel se développent plusieurs volumes : c'est l'un des concepts principaux du projet.",
         "en": "The programme calls for a wide range of activities: residential, leisure and entertainment. Organic architecture drives its expression, through the sculptural form of parts of the outer envelope and the rhythm of its structure and massing, so that it blends into the setting and nature of Hergla.\n\nThe basic form of the project is inspired by a large fish, on which several volumes unfold: this is one of the project's main concepts.",
@@ -496,7 +496,7 @@
         "en": "Built",
         "ar": "منجز"
       },
-      "vedette": 5,
+      "vedette": 6,
       "parti": {
         "fr": "L'idée principale du projet : associer la culture et la lecture à un lieu de vie et de joie.\n\nLa façade en est le manifeste : un grand mur-rideau vitré d'où s'échappent les pages d'un livre ouvert et des lettres arabes dorées, comme si la lecture débordait du bâtiment vers la ville. Les balcons fleuris, les plantes grimpantes et la terrasse sous pergola prolongent cette idée d'un lieu vivant et accueillant.",
         "en": "The main idea of the project: to bring culture and reading together with a place of life and joy.\n\nThe façade is its manifesto: a large glazed curtain wall from which the pages of an open book and golden Arabic letters escape, as if reading were spilling out of the building into the city. Flower-filled balconies, climbing plants and a roof terrace under a pergola extend the idea of a lively, welcoming place.",
@@ -560,7 +560,7 @@
         "en": "Built",
         "ar": "منجز"
       },
-      "vedette": 6,
+      "vedette": 0,
       "parti": {
         "fr": "",
         "en": "",
@@ -2839,7 +2839,7 @@
       "annee": 2026,
       "annee_affichee": "",
       "categorie": "pub",
-      "vedette": 0,
+      "vedette": 2,
       "titre": {
         "fr": "Réaménagement du lycée de Hammam Sousse (1ère tranche)",
         "en": "Redevelopment of Hammam Sousse secondary school (phase 1)",
@@ -2913,7 +2913,7 @@
       "annee": 2026,
       "annee_affichee": "",
       "categorie": "eco",
-      "vedette": 0,
+      "vedette": 3,
       "titre": {
         "fr": "Centre administratif à Enfidha",
         "en": "Administrative centre in Enfidha",
@@ -2970,7 +2970,7 @@
       "annee": 2026,
       "annee_affichee": "",
       "categorie": "loi",
-      "vedette": 0,
+      "vedette": 4,
       "titre": {
         "fr": "Réhabilitation de l'hôtel Om Elkhir",
         "en": "Refurbishment of the Om Elkhir hotel",
@@ -3013,13 +3013,13 @@
         "ar": "- كاسرات شمس خشبية تصفي أشعة الشمس.\n- طلاء بالجير يسمح بتنفس الجدران.\n- إضاءة LED غير مباشرة."
       },
       "images": [
-        "/images/uploads/hotel-om-elkhir-insertion.jpg",
         "/images/uploads/hotel-om-elkhir-reception.jpg",
         "/images/uploads/hotel-om-elkhir-accueil.jpg",
         "/images/uploads/hotel-om-elkhir-salon-couloir.jpg",
         "/images/uploads/hotel-om-elkhir-chambre.jpg",
         "/images/uploads/hotel-om-elkhir-chambre-salon.jpg",
-        "/images/uploads/hotel-om-elkhir-suite.jpg"
+        "/images/uploads/hotel-om-elkhir-suite.jpg",
+        "/images/uploads/hotel-om-elkhir-insertion.jpg"
       ],
       "plans": [
         {
@@ -3111,7 +3111,7 @@
       "annee": 2026,
       "annee_affichee": "",
       "categorie": "hab",
-      "vedette": 0,
+      "vedette": 5,
       "titre": {
         "fr": "Immeuble R+3 « Paris Building »",
         "en": "Four-storey building “Paris Building”",

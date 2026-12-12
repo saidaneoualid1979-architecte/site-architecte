@@ -1689,7 +1689,7 @@ function makeReel(box,imgs,{dur=7000,onChange=null,auto=true,lazy=true}={}){
   return {go,next:()=>go(i+1),prev:()=>go(i-1),pause(){paused=true;clearTimeout(timer);},play(){paused=false;schedule();},kill(){alive=false;clearTimeout(timer);},get i(){return i;},get paused(){return paused;},n:els.length};
 }
 const pById=id=>P.find(p=>p.id===id);
-let HERO=[["o6","olympic"],["n3","cafe26"],[124,"hergla"],["e2","eljem"],["w0","culture24"],[9,"olympic"],["k2","kalaa"],[35,"kantaoui"],[105,"villa16"],["d1","djerba"]];
+let HERO=[["o6", "olympic"], ["/images/uploads/lycee-hammam-sousse-13.jpg", "lycee-hammam-sousse"], ["/images/uploads/enfidha-rond-point.jpg", "centre-admin-enfidha"], ["/images/uploads/hotel-om-elkhir-reception.jpg", "auberge-rehabilitation"], ["/images/uploads/paris-building-facade.jpg", "paris-building"], ["w0", "culture24"], ["/images/uploads/lycee-hammam-sousse-09.jpg", "lycee-hammam-sousse"], [125, "ministry"], ["o7", "olympic"], ["/images/uploads/epicerie-nacer-facade-nuit.jpg", "epicerie-messaadine"]];
 let heroReel;
 function heroCaption(k){
   const p=pById(HERO[k][1]);
