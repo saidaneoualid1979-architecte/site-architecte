@@ -47,41 +47,6 @@
       "id": "ECOLE PRIMAIRE EL EZDIHAR - ZAWIA SOUSSE"
     },
     {
-      "annee": 2023,
-      "facades_existantes": [
-        {
-          "image": "/images/uploads/83904354_466244334279904_3759964024758861824_n.jpg"
-        }
-      ],
-      "avant_apres": [
-        {
-          "avant": "/images/uploads/img_20191023_113053.jpg",
-          "apres": "/images/uploads/img20240226100332.jpg"
-        }
-      ],
-      "mission": {
-        "fr": "CONCEPTION / PERMIS DE BATIR / DECORATION INTERIEURE ET SUIVI DE CHANTIER"
-      },
-      "surface": "100 M²",
-      "existant": [
-        "/images/uploads/img_20191023_113127.jpg"
-      ],
-      "maitre_ouvrage": {
-        "fr": "MUNICIPALITE DE AKOUDA",
-        "en": "MUNICIPALITE DE AKOUDA"
-      },
-      "vedette": 0,
-      "parti": {
-        "fr": "CREER ET CONCEVOIR UN ESPACE DE VIE AUSSI BIEN POUR LES EMPLOYES QUE POUR LES VISITEURS"
-      },
-      "categorie": "pub",
-      "images": [
-        "/images/uploads/83999001_537718213528455_3702008753973886976_n.jpg",
-        "/images/uploads/83667444_2642791379286469_4717363933558603776_n.jpg"
-      ],
-      "id": "Maison de Service Akouda"
-    },
-    {
       "vedette": 2,
       "titre": {
         "fr": "REAMENAGEMENT D'UN LOCAL DE SERVICE A AKOUDA"
@@ -93,7 +58,9 @@
         "/images/uploads/img20240226085110.jpg",
         "/images/uploads/img20240419110217.jpg",
         "/images/uploads/img20240306151553.jpg",
-        "/images/uploads/img20240419110142.jpg"
+        "/images/uploads/img20240419110142.jpg",
+        "/images/uploads/83999001_537718213528455_3702008753973886976_n.jpg",
+        "/images/uploads/83667444_2642791379286469_4717363933558603776_n.jpg"
       ],
       "maitre_ouvrage": {
         "fr": "MUNICIPALITE DE AKOUDA"
@@ -107,8 +74,29 @@
         {
           "avant": "/images/uploads/83904354_466244334279904_3759964024758861824_n.jpg",
           "apres": "/images/uploads/img20240226085110.jpg"
+        },
+        {
+          "avant": "/images/uploads/img_20191023_113053.jpg",
+          "apres": "/images/uploads/img20240226100332.jpg"
         }
-      ]
+      ],
+      "annee": 2023,
+      "categorie": "pub",
+      "mission": {
+        "fr": "CONCEPTION / PERMIS DE BATIR / DECORATION INTERIEURE ET SUIVI DE CHANTIER"
+      },
+      "parti": {
+        "fr": "CREER ET CONCEVOIR UN ESPACE DE VIE AUSSI BIEN POUR LES EMPLOYES QUE POUR LES VISITEURS"
+      },
+      "facades_existantes": [
+        {
+          "image": "/images/uploads/83904354_466244334279904_3759964024758861824_n.jpg"
+        }
+      ],
+      "existant": [
+        "/images/uploads/img_20191023_113127.jpg"
+      ],
+      "id": "akouda"
     },
     {
       "bioclimatique": {
