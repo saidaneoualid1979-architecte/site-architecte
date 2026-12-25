@@ -567,6 +567,10 @@ html[lang="ar"] .pp-text h3,html[lang="ar"] .pp-h{font-family:var(--arabic)}
 .duo figcaption{position:absolute;top:.8rem;inset-inline-start:.8rem;padding:.3rem .7rem;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font-size:.82rem;font-weight:600}
 .duo figcaption.after{background:var(--sun);color:#14232a}
 @media (max-width:640px){.duo{grid-template-columns:1fr}}
+.pp-video{padding-bottom:clamp(2.5rem,5vw,4.5rem)}
+.pp-video[hidden]{display:none}
+.pp-video .pp-h{margin-bottom:1rem}
+.pp-video video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:3px}
 .drw{display:grid;gap:1.5rem;margin-bottom:2.5rem}
 .drw figure{margin:0}
 .drw button{all:unset;cursor:zoom-in;display:block;width:100%;background:#fff;border-radius:3px;overflow:hidden}
@@ -812,6 +816,7 @@ html[lang="ar"] .pp-text h3,html[lang="ar"] .pp-h{font-family:var(--arabic)}
     <dl class="pp-fiche" id="ppFiche"></dl>
     <div class="pp-text" id="ppText"></div>
   </div>
+  <div class="wrap pp-video" id="ppVideo" hidden></div>
   <div class="wrap pp-before" id="ppBefore"></div>
   <div class="wrap"><h3 class="pp-h" id="ppGalT"></h3><div class="pp-gal" id="ppGal"></div>
     <div class="pp-nav"><button type="button" class="btn ghost" id="ppPrev"></button><button type="button" class="btn ghost" id="ppNext"></button></div></div>
@@ -1017,7 +1022,7 @@ Object.assign(T.fr,{
  dSketch:"Schémas de principe bioclimatiques",
  pDrawings:"Façades et coupes",dEast:"Façade est",dWest:"Façade ouest",dCutA:"Coupe A-A",dCutB:"Coupe B-B",
  pBeforeSite:"État existant avant travaux",
- pBefore:"État existant : les quatre façades",pCompare:"Avant / après",lblBefore:"Existant",lblAfter:"Projet",
+ pVideo:"Le film du projet",pBefore:"État existant : les quatre façades",pCompare:"Avant / après",lblBefore:"Existant",lblAfter:"Projet",
  seeProject:"Voir le projet",fClient:"Maître d'ouvrage",fPlace:"Lieu",fYear:"Année",fArea:"Surface",fStatus:"Statut",fMission:"Mission",pIdea:"Parti architectural",pBio:"Choix bioclimatiques",pGallery:"Images du projet",tbd:"[À compléter]",
  nSvc:"Prestations",svcTitle:"Nos prestations",svcLead:"De la première demande d'autorisation jusqu'à la fin du chantier.",waCta:"Écrire sur WhatsApp",mapCta:"Voir sur Google Maps",
  manifesto:"<span><i>Construire</i></span><span><i>avec le</i></span><span><i>climat.</i></span>",reelSub:"Vingt ans d'architecture, d'intérieurs et de conception bioclimatique, de Sousse à Florence.",watch:"Voir le film",expTitle:"Nos domaines d'expertise",expLead:"Toutes les échelles, de l'intérieur d'un café à l'extension d'un marché de gros. Choisissez un domaine pour voir ses références.",aboutTitle:"L'agence",aboutBody:"Basée à Sousse, l'agence conçoit des bâtiments et des intérieurs à partir du climat de chaque site : orientation, soleil, ombre, ventilation et lumière naturelle.",aboutCta:"Découvrir l'équipe",stageTitle:"La maquette sous le soleil réel de Sousse",pause:"Pause",play:"Lecture",
@@ -1046,7 +1051,7 @@ Object.assign(T.en,{
  dSketch:"Bioclimatic concept diagrams",
  pDrawings:"Elevations and sections",dEast:"East elevation",dWest:"West elevation",dCutA:"Section A-A",dCutB:"Section B-B",
  pBeforeSite:"The existing space before works",
- pBefore:"Existing building: the four façades",pCompare:"Before / after",lblBefore:"Existing",lblAfter:"Project",
+ pVideo:"The project film",pBefore:"Existing building: the four façades",pCompare:"Before / after",lblBefore:"Existing",lblAfter:"Project",
  seeProject:"View the project",fClient:"Client",fPlace:"Location",fYear:"Year",fArea:"Floor area",fStatus:"Status",fMission:"Scope",pIdea:"Design concept",pBio:"Bioclimatic choices",pGallery:"Project images",tbd:"[To be completed]",
  nSvc:"Services",svcTitle:"Our services",svcLead:"From the first permit application to the end of the works.",waCta:"Message on WhatsApp",mapCta:"View on Google Maps",
  manifesto:"<span><i>Building</i></span><span><i>with the</i></span><span><i>climate.</i></span>",reelSub:"Twenty years of architecture, interiors and bioclimatic design, from Sousse to Florence.",watch:"Watch the film",expTitle:"Our expertise",expLead:"Every scale, from a café interior to a wholesale market extension. Pick an area to see its references.",aboutTitle:"The practice",aboutBody:"Based in Sousse, the practice designs buildings and interiors from the climate of each site: orientation, sun, shade, ventilation and daylight.",aboutCta:"Meet the team",stageTitle:"The model under the real sun of Sousse",pause:"Pause",play:"Play",
@@ -1075,7 +1080,7 @@ Object.assign(T.ar,{
  dSketch:"مخططات المبادئ البيومناخية",
  pDrawings:"الواجهات والمقاطع",dEast:"الواجهة الشرقية",dWest:"الواجهة الغربية",dCutA:"المقطع أ-أ",dCutB:"المقطع ب-ب",
  pBeforeSite:"الوضع الحالي قبل الأشغال",
- pBefore:"الوضع الحالي: الواجهات الأربع",pCompare:"قبل / بعد",lblBefore:"الحالي",lblAfter:"المشروع",
+ pVideo:"فيلم المشروع",pBefore:"الوضع الحالي: الواجهات الأربع",pCompare:"قبل / بعد",lblBefore:"الحالي",lblAfter:"المشروع",
  seeProject:"اكتشف المشروع",fClient:"صاحب المشروع",fPlace:"الموقع",fYear:"السنة",fArea:"المساحة",fStatus:"الوضعية",fMission:"المهمة",pIdea:"الفكرة المعمارية",pBio:"الخيارات البيومناخية",pGallery:"صور المشروع",tbd:"[لاحقا]",
  nSvc:"الخدمات",svcTitle:"خدماتنا",svcLead:"من أول مطلب ترخيص إلى نهاية الأشغال.",waCta:"راسلنا على واتساب",mapCta:"الموقع على خرائط Google",
  manifesto:"<span><i>نبني</i></span><span><i>مع</i></span><span><i>المناخ.</i></span>",reelSub:"عشرون سنة من العمارة والهندسة الداخلية والتصميم البيومناخي، من سوسة إلى فلورنسا.",watch:"شاهد الفيلم",expTitle:"مجالات خبرتنا",expLead:"كل المقاييس، من التصميم الداخلي لمقهى إلى توسعة سوق الجملة. اختر مجالا لمشاهدة مراجعه.",aboutTitle:"المكتب",aboutBody:"يقع المكتب في سوسة، ويصمّم المباني والفضاءات الداخلية انطلاقا من مناخ كل موقع: التوجيه، الشمس، الظل، التهوئة والإضاءة الطبيعية.",aboutCta:"تعرّف على الفريق",stageTitle:"المجسّم تحت الشمس الحقيقية لسوسة",pause:"إيقاف مؤقت",play:"تشغيل",
@@ -1578,6 +1583,14 @@ function renderBefore(p){
   }));
 }
 
+function renderVideo(p){
+  const box=$("#ppVideo"), f=p.fiche||{}, old=box.querySelector("video");
+  if(!f.video){if(old)old.pause();box.innerHTML="";box.hidden=true;return;}
+  box.hidden=false; const h=T[L].pVideo;
+  if(old&&old.getAttribute("src")===f.video){box.querySelector(".pp-h").textContent=h;return;}
+  box.innerHTML=`<h3 class="pp-h">${esc(h)}</h3><video controls playsinline preload="none" src="${esc(f.video)}"${f.videoPoster?` poster="${esc(f.videoPoster)}"`:""} aria-label="${esc(h)} : ${esc(p.t[L])}"></video>`;
+  box.querySelector("video").addEventListener("play",()=>{ppReel&&ppReel.pause();});
+}
 const pp=$("#pp"); let ppReel=null, ppCur=null, ppOpener=null;
 function ppOrder(){return P.filter(p=>p.img.length).sort((a,b)=>(a.f||99)-(b.f||99)||b.y-a.y);}
 function openProject(id,el){
@@ -1589,7 +1602,7 @@ function openProject(id,el){
   $("#ppFiche").innerHTML=rows.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join("");
   $("#ppText").innerHTML=(p.d?`<p class="lead">${esc(p.d[L])}</p>`:"")+
     `<h3>${esc(t.pIdea)}</h3>${f.ideaHtml?`<div class="rich">${f.ideaHtml[L]}</div>`:`<p>${f.idea?esc(f.idea[L]):tbd}</p>`}<h3>${esc(t.pBio)}</h3>${f.bioHtml?`<div class="rich bio">${f.bioHtml[L]}</div>`:`<p>${f.bio?esc(f.bio[L]):tbd}</p>`}`;
-  renderBefore(p);
+  renderVideo(p); renderBefore(p);
   $("#ppGalT").textContent=t.pGallery+" ("+p.img.length+")";
   $("#ppGal").innerHTML=p.img.map((k,i)=>`<button type="button" data-gal="${i}" aria-label="${esc(p.t[L])} ${i+1}/${p.img.length}"><img src="${IMG[k]}" alt="" loading="lazy" decoding="async"></button>`).join("");
   const ord=ppOrder(), ix=ord.indexOf(p);
@@ -1605,7 +1618,7 @@ $("#ppClose").onclick=()=>pp.close();
 $("#ppPrev").onclick=e=>openProject(e.currentTarget.dataset.go);
 $("#ppNext").onclick=e=>openProject(e.currentTarget.dataset.go);
 $("#ppGal").addEventListener("click",e=>{const b=e.target.closest("[data-gal]");if(!b)return;cur=ppCur;idx=+b.dataset.gal;opener=b;showLb();lb.showModal();});
-pp.addEventListener("close",()=>{ppReel&&ppReel.kill();ppReel=null;heroReel&&heroReel.play();if(ppOpener&&document.contains(ppOpener))ppOpener.focus();});
+pp.addEventListener("close",()=>{const v=$("#ppVideo video");if(v)v.pause();ppReel&&ppReel.kill();ppReel=null;heroReel&&heroReel.play();if(ppOpener&&document.contains(ppOpener))ppOpener.focus();});
 
 /* ---------- editable content (JSON files edited from /admin) ---------- */
 let CONTACT={email:"saidaneoualid1979@gmail.com",telephone:"+216 97 221 915",whatsapp:"21697221915",google_maps:"https://maps.app.goo.gl/Z3T9yheei88XKPir6"};
@@ -1640,6 +1653,7 @@ function fromJSON(q){
   set("before",(q.facades_existantes||[]).filter(x=>x&&x.image).map(x=>[x.image,L3e(x.legende)]));
   set("duos",(q.avant_apres||[]).filter(x=>x&&x.avant&&x.apres).map(x=>[x.avant,x.apres]));
   set("beforeGrid",(q.existant||[]).filter(Boolean));
+  set("video",q.video); set("videoPoster",q.video_affiche);
   return {id:q.id||("p"+Math.random().toString(36).slice(2,8)),y:+q.annee||0,yl:q.annee_affichee||"",c:q.categorie||"pub",f:+q.vedette||0,
     img:(q.images||[]).filter(Boolean),t:L3e(q.titre),p:L3(q.lieu),d:L3e(q.resume),fiche:Object.keys(fiche).length?fiche:undefined};
 }

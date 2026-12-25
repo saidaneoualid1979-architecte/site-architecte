@@ -44,7 +44,9 @@
       "images": [
         "/images/uploads/whatsapp-image-2026-10-06-at-17.54.55-2-.jpeg"
       ],
-      "id": "ECOLE PRIMAIRE EL EZDIHAR - ZAWIA SOUSSE"
+      "id": "ECOLE PRIMAIRE EL EZDIHAR - ZAWIA SOUSSE",
+      "video": "/videos/ecole-el-ezdihar.mp4",
+      "video_affiche": "/images/uploads/ecole-ezdihar-video.jpg"
     },
     {
       "vedette": 8,

@@ -71,6 +71,8 @@ collections:
                 name: images
                 widget: list
                 field: {label: "Image", name: image, widget: image}
+              - {label: "Film du projet (vidéo MP4, facultatif, moins de 25 Mo)", name: video, widget: file, required: false}
+              - {label: "Image d'attente du film (facultatif)", name: video_affiche, widget: image, required: false}
               - label: "Maître d'ouvrage"
                 name: maitre_ouvrage
                 widget: object
