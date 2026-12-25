@@ -1,50 +1,66 @@
 {
   "projets": [
     {
-      "avant_apres": [
-        {
-          "apres": "/images/uploads/whatsapp-image-2026-10-06-at-17.54.54.jpeg"
-        }
-      ],
-      "plans": [
-        {
-          "image": "/images/uploads/whatsapp-image-2026-10-06-at-17.54.54-2-.jpeg"
-        }
-      ],
+      "avant_apres": [],
+      "plans": [],
       "annee_affichee": "2025 - 2026",
       "mission": {
-        "fr": "CONCEPTION - DOSSIER D'APPEL D'OFFRE - DOSSIER D'EXECUTION - DECORATION - SUIVI DE CHANTIER "
+        "fr": "Conception, dossier d'appel d'offres, dossier d'exécution, décoration et suivi de chantier",
+        "en": "Design, tender documents, construction documents, interior design and site supervision",
+        "ar": "التصميم وملف طلب العروض وملف التنفيذ والديكور ومتابعة الأشغال"
       },
       "resume": {
-        "fr": "PROJET DE CONSTRUCTION D'UNE ECOLE PRIMAIRE DE 500M² COMPOSEE DE DEUX SALLES DE CLASSE , D'UN BLOC SANITAIRE ET D'UNE ADMINISTRATION "
+        "fr": "Construction d'une école primaire de 500 m² : deux salles de classe, un bloc sanitaire et une administration.",
+        "en": "Construction of a 500 m² primary school: two classrooms, a sanitary block and an administration wing.",
+        "ar": "بناء مدرسة ابتدائية بمساحة 500 م²: قاعتا تدريس ووحدة صحية وجناح إداري."
       },
-      "surface": "500M²",
+      "surface": "500 m²",
       "lieu": {
-        "fr": "ZAWIA SOUSSE"
+        "fr": "Zaouia Sousse",
+        "en": "Zaouiet Sousse, Tunisia",
+        "ar": "زاوية سوسة"
       },
-      "existant": [
-        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.57-3-.jpeg",
-        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.57-4-.jpeg",
-        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.58-4-.jpeg"
-      ],
+      "existant": [],
       "maitre_ouvrage": {
-        "fr": "DELEGATION REGIONALE DE L'ENSEIGNEMENT DE SOUSSE"
+        "fr": "Délégation régionale de l'enseignement de Sousse",
+        "en": "Regional Education Authority of Sousse",
+        "ar": "المندوبية الجهوية للتربية بسوسة"
       },
       "titre": {
-        "fr": "ECOLE PRIMAIRE EL EZDIHAR - ZAWIA SOUSSE"
+        "fr": "École primaire El Ezdihar",
+        "en": "El Ezdihar Primary School",
+        "ar": "المدرسة الابتدائية الازدهار"
       },
       "statut": {
-        "fr": "REALISEE"
+        "fr": "Réalisée",
+        "en": "Completed",
+        "ar": "منجزة"
       },
       "vedette": 1,
       "parti": {
-        "fr": "CONCEVOIR UN ETABLISSEMENT VIVANT POUR LES ELEVES AFIN DU'IL PUISSE ETUDIER ET PASSER DE BEAUX MOMENTS TOUT EN TENANT COMPTE DES ORIENTATIONS, MATERIAUX DE CONSTRUCTION ET DU CHOIX DES COULEURS SUIVANT LA PSYCHOLOGIE DE L'ENFANT."
+        "fr": "Concevoir un établissement vivant, où les élèves étudient et passent de beaux moments, en tenant compte des orientations, des matériaux et de couleurs choisies selon la psychologie de l'enfant.\n\nLa clôture devient un abécédaire : lettres et chiffres géants sont creusés dans le mur et peints. Les gradins de la cour portent le nom de l'école. Le même jeu de carrés et de rectangles se retrouve sur les portes, les sols et la faïence.",
+        "en": "To design a lively place where pupils study and enjoy their time, taking into account orientation, materials and colours chosen according to child psychology.\n\nThe boundary wall becomes an alphabet: giant letters and numbers are recessed into it and painted. The courtyard steps carry the name of the school. The same play of squares and rectangles runs through the doors, the floors and the tiling.",
+        "ar": "تصميم مؤسسة نابضة بالحياة يدرس فيها التلاميذ ويقضون أوقاتا جميلة، مع مراعاة التوجيه ومواد البناء واختيار الألوان وفق سيكولوجية الطفل.\n\nيتحول السياج إلى أبجدية: حروف وأرقام كبيرة محفورة في الجدار وملونة. وتحمل مدارج الساحة اسم المدرسة. ويتكرر تشكيل المربعات والمستطيلات نفسه في الأبواب والأرضيات والخزف."
       },
       "categorie": "pub",
       "images": [
-        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.55-2-.jpeg"
+        "/images/uploads/ecole-ezdihar-portail.jpg",
+        "/images/uploads/ecole-ezdihar-facade-cour.jpg",
+        "/images/uploads/ecole-ezdihar-classe.jpg",
+        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.58-4-.jpeg",
+        "/images/uploads/ecole-ezdihar-mur-lettres.jpg",
+        "/images/uploads/ecole-ezdihar-cadres-fenetres.jpg",
+        "/images/uploads/ecole-ezdihar-porte.jpg",
+        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.54-2-.jpeg",
+        "/images/uploads/ecole-ezdihar-allee-drapeau.jpg",
+        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.55-2-.jpeg",
+        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.57-3-.jpeg",
+        "/images/uploads/ecole-ezdihar-cour.jpg",
+        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.57-4-.jpeg",
+        "/images/uploads/ecole-ezdihar-portail-lettres.jpg",
+        "/images/uploads/whatsapp-image-2026-10-06-at-17.54.54.jpeg"
       ],
-      "id": "ECOLE PRIMAIRE EL EZDIHAR - ZAWIA SOUSSE",
+      "id": "ecole-el-ezdihar",
       "video": "/videos/ecole-el-ezdihar.mp4",
       "video_affiche": "/images/uploads/ecole-ezdihar-video.jpg",
       "annee": 2026

@@ -3,8 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AWSC Bioclimatic — Architecture World Structure Company and Bioclimatic</title>
-<meta name="description" content="Agence d'architecture et de conception bioclimatique à Sousse, Tunisie. Walid Saidane, architecte.">
+<title>Walid Saidane, architecte bioclimatique | Tunisie et international</title>
+<meta name="description" content="Agence AWSC Bioclimatic : permis de bâtir, dossier d'exécution, suivi de chantier, architecture d'intérieur et construction écologique. 20 ans d'expérience entre la Tunisie et l'Italie.">
+<link rel="canonical" href="https://saidanewalid-architecte.tn/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AWSC Bioclimatic">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Walid Saidane, architecte bioclimatique | Tunisie et international">
+<meta property="og:description" content="Agence AWSC Bioclimatic : permis de bâtir, dossier d'exécution, suivi de chantier, architecture d'intérieur et construction écologique. 20 ans d'expérience entre la Tunisie et l'Italie.">
+<meta property="og:url" content="https://saidanewalid-architecte.tn/">
+<meta property="og:image" content="https://saidanewalid-architecte.tn/images/uploads/partage-site.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "AWSC Bioclimatic", "alternateName": "Architecture World Structure Company and Bioclimatic", "description": "Agence AWSC Bioclimatic : permis de bâtir, dossier d'exécution, suivi de chantier, architecture d'intérieur et construction écologique. 20 ans d'expérience entre la Tunisie et l'Italie.", "url": "https://saidanewalid-architecte.tn/", "image": "https://saidanewalid-architecte.tn/images/uploads/partage-site.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Sousse", "addressCountry": "TN"}, "founder": {"@type": "Person", "name": "Walid Saidane", "jobTitle": "Architecte"}, "areaServed": ["Tunisie", "International"], "knowsLanguage": ["fr", "ar", "it", "en"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -524,7 +536,7 @@ html[lang="ar"] .pp-text h3,html[lang="ar"] .pp-h{font-family:var(--arabic)}
 .pp-gal button:hover img{transform:scale(1.04)}
 .pp-gal button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .pp-nav{display:flex;justify-content:space-between;gap:1rem;padding-block:3rem 4rem}
-@media (max-width:860px){.pp-body{grid-template-columns:1fr}.pp-gal{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.pp-fiche{position:static}.pp-body{grid-template-columns:1fr}.pp-gal{grid-template-columns:1fr 1fr}}
 .slide .see{margin-top:1.4rem;min-height:46px;font-size:.95rem}
 .r-link{all:unset;cursor:pointer;font-weight:600}
 .r-link:hover{color:var(--sea);text-decoration:underline}
@@ -1599,26 +1611,33 @@ function openProject(id,el){
   $("#ppTitle").textContent=p.t[L];
   $("#ppMeta").innerHTML=`<b>${esc(String(p.yl||p.y))}</b><span>${p.p?esc(p.p[L]):""}</span><span>${esc(CATS[p.c][L])}</span>`;
   const rows=[[t.fClient,f.client?esc(f.client[L]):tbd],[t.fPlace,p.p?esc(p.p[L]):tbd],[t.fYear,esc(String(p.yl||p.y))],[t.fArea,f.area?`<span dir="ltr">${esc(f.area)}</span>`:tbd],[t.fStatus,f.status?esc(f.status[L]):tbd],[t.fMission,f.mission?esc(f.mission[L]):tbd]];
-  $("#ppFiche").innerHTML=rows.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join("");
+  $("#ppFiche").innerHTML=rows.filter(([k,v])=>v&&v!==tbd).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join("");
   $("#ppText").innerHTML=(p.d?`<p class="lead">${esc(p.d[L])}</p>`:"")+
-    `<h3>${esc(t.pIdea)}</h3>${f.ideaHtml?`<div class="rich">${f.ideaHtml[L]}</div>`:`<p>${f.idea?esc(f.idea[L]):tbd}</p>`}<h3>${esc(t.pBio)}</h3>${f.bioHtml?`<div class="rich bio">${f.bioHtml[L]}</div>`:`<p>${f.bio?esc(f.bio[L]):tbd}</p>`}`;
+    (f.ideaHtml||f.idea?`<h3>${esc(t.pIdea)}</h3>${f.ideaHtml?`<div class="rich">${f.ideaHtml[L]}</div>`:`<p>${esc(f.idea[L])}</p>`}`:"")+
+    (f.bioHtml||f.bio?`<h3>${esc(t.pBio)}</h3>${f.bioHtml?`<div class="rich bio">${f.bioHtml[L]}</div>`:`<p>${esc(f.bio[L])}</p>`}`:"");
   renderVideo(p); renderBefore(p);
   $("#ppGalT").textContent=t.pGallery+" ("+p.img.length+")";
   $("#ppGal").innerHTML=p.img.map((k,i)=>`<button type="button" data-gal="${i}" aria-label="${esc(p.t[L])} ${i+1}/${p.img.length}"><img src="${IMG[k]}" alt="" loading="lazy" decoding="async"></button>`).join("");
   const ord=ppOrder(), ix=ord.indexOf(p);
-  const pv=ord[(ix-1+ord.length)%ord.length], nx=ord[(ix+1)%ord.length];
+  const pv=ord[(Math.max(ix,0)-1+ord.length)%ord.length], nx=ord[(ix+1)%ord.length];
   $("#ppPrev").textContent="← "+pv.t[L]; $("#ppPrev").dataset.go=pv.id;
   $("#ppNext").textContent=nx.t[L]+" →"; $("#ppNext").dataset.go=nx.id;
   $("#ppClose").textContent=t.close;
-  ppReel&&ppReel.kill(); ppReel=makeReel($("#ppReel"),p.img.slice(0,6),{dur:5200,lazy:false}); ppReel.go(0);
+  ppReel&&ppReel.kill(); ppReel=null; $("#ppReel").innerHTML="";
+  if(p.img.length){ppReel=makeReel($("#ppReel"),p.img.slice(0,6),{dur:5200,lazy:false}); ppReel.go(0);}
+  $("#ppGalT").hidden=!p.img.length;
   heroReel&&heroReel.pause();
   if(!pp.open) pp.showModal(); pp.scrollTop=0;
+  try{history.replaceState(null,"","#projet-"+encodeURIComponent(p.id))}catch(e){}
 }
 $("#ppClose").onclick=()=>pp.close();
 $("#ppPrev").onclick=e=>openProject(e.currentTarget.dataset.go);
 $("#ppNext").onclick=e=>openProject(e.currentTarget.dataset.go);
 $("#ppGal").addEventListener("click",e=>{const b=e.target.closest("[data-gal]");if(!b)return;cur=ppCur;idx=+b.dataset.gal;opener=b;showLb();lb.showModal();});
-pp.addEventListener("close",()=>{const v=$("#ppVideo video");if(v)v.pause();ppReel&&ppReel.kill();ppReel=null;heroReel&&heroReel.play();if(ppOpener&&document.contains(ppOpener))ppOpener.focus();});
+pp.addEventListener("close",()=>{try{if(location.hash.startsWith("#projet-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}const v=$("#ppVideo video");if(v)v.pause();ppReel&&ppReel.kill();ppReel=null;heroReel&&heroReel.play();if(ppOpener&&document.contains(ppOpener))ppOpener.focus();});
+
+function openFromHash(){const m=location.hash.match(/^#projet-(.+)$/); if(m){try{openProject(decodeURIComponent(m[1]))}catch(e){}}}
+window.addEventListener("hashchange",openFromHash);
 
 /* ---------- editable content (JSON files edited from /admin) ---------- */
 let CONTACT={email:"saidaneoualid1979@gmail.com",telephone:"+216 97 221 915",whatsapp:"21697221915",google_maps:"https://maps.app.goo.gl/Z3T9yheei88XKPir6"};
@@ -1683,7 +1702,7 @@ function renderTeam(){
   $("#collabList").innerHTML=cl.length?cl.map(c=>`<li><b>${esc(c.nom||"")}</b>${c.nom?", ":""}${esc(lbl(c.texte))}</li>`).join(""):`<li>${t.collab1}</li><li>${t.collab2}</li>`;
   const m=(e.membres||[]).filter(x=>x&&x.nom);
   $("#members").innerHTML=m.length?m.map(x=>`<div class="member">${x.photo?`<img src="${IMG[x.photo]}" alt="" style="width:64px;height:64px;border-radius:50%;object-fit:cover;margin-bottom:.9rem">`:`<div class="ph">${esc(x.nom.trim()[0]||"?")}</div>`}<h3>${esc(x.nom)}</h3><p>${esc(lbl(x.role))}</p></div>`).join("")
-    :`<div class="member"><div class="ph">?</div><h3>${t.tbdName}</h3><p>${t.tbdRole}</p></div>`.repeat(3);
+    :"";
 }
 /* ---------- cinematic reels ---------- */
 function makeReel(box,imgs,{dur=7000,onChange=null,auto=true,lazy=true}={}){
@@ -1782,6 +1801,7 @@ initMiniLogo();
 updateLive();
 setInterval(updateLive,30000);
 onScroll();
+openFromHash();
 });
 </script>
 </body>
