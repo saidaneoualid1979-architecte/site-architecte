@@ -36,7 +36,7 @@
       "statut": {
         "fr": "REALISEE"
       },
-      "vedette": 0,
+      "vedette": 1,
       "parti": {
         "fr": "CONCEVOIR UN ETABLISSEMENT VIVANT POUR LES ELEVES AFIN DU'IL PUISSE ETUDIER ET PASSER DE BEAUX MOMENTS TOUT EN TENANT COMPTE DES ORIENTATIONS, MATERIAUX DE CONSTRUCTION ET DU CHOIX DES COULEURS SUIVANT LA PSYCHOLOGIE DE L'ENFANT."
       },
@@ -46,10 +46,11 @@
       ],
       "id": "ECOLE PRIMAIRE EL EZDIHAR - ZAWIA SOUSSE",
       "video": "/videos/ecole-el-ezdihar.mp4",
-      "video_affiche": "/images/uploads/ecole-ezdihar-video.jpg"
+      "video_affiche": "/images/uploads/ecole-ezdihar-video.jpg",
+      "annee": 2026
     },
     {
-      "vedette": 8,
+      "vedette": 9,
       "titre": {
         "fr": "REAMENAGEMENT D'UN LOCAL DE SERVICE A AKOUDA"
       },
@@ -181,7 +182,7 @@
         "en": "Design study phase",
         "ar": "مرحلة دراسة المشروع"
       },
-      "vedette": 1,
+      "vedette": 2,
       "parti": {
         "fr": "La nouvelle Salle Olympique de Sousse est conçue comme une icône contemporaine de la Tunisie méditerranéenne. Plus qu'un équipement sportif, elle devient un symbole national où l'excellence sportive rencontre l'identité culturelle tunisienne.\n\nL'architecture s'inspire de trois éléments fondateurs du territoire :\n\n- la Méditerranée et le mouvement des vagues ;\n- la lumière blanche des villes côtières tunisiennes ;\n- le patrimoine géométrique et artisanal de la médina de Sousse.\n\nL'objectif : une architecture qui ne pourrait exister nulle part ailleurs qu'en Tunisie, tout en répondant aux standards internationaux des infrastructures olympiques contemporaines.",
         "en": "The new Sousse Olympic Hall is designed as a contemporary icon of Mediterranean Tunisia. More than a sports facility, it becomes a national symbol where sporting excellence meets Tunisian cultural identity.\n\nThe architecture draws on three founding elements of the territory:\n\n- the Mediterranean and the movement of the waves;\n- the white light of Tunisia's coastal towns;\n- the geometric and craft heritage of the Sousse medina.\n\nThe aim: an architecture that could exist nowhere but in Tunisia, while meeting the international standards of contemporary Olympic facilities.",
@@ -349,7 +350,7 @@
         "en": "Built",
         "ar": "منجز"
       },
-      "vedette": 7,
+      "vedette": 8,
       "parti": {
         "fr": "Concevoir un bâtiment qui place le confort de ses usagers au centre du projet, grâce à la végétation et aux plans d'eau.",
         "en": "To design a building that puts the comfort of its users at the heart of the project, using vegetation and water features.",
@@ -441,7 +442,7 @@
         "en": "Completed project",
         "ar": "مشروع منجز"
       },
-      "vedette": 6,
+      "vedette": 7,
       "parti": {
         "fr": "La fonction du projet suggère un large éventail d'activités : résidentielles, de loisirs et de divertissement. L'architecture organique est à l'origine de son expression, par la plastique de certaines parties de l'enveloppe extérieure, mais aussi par le rythme de sa structure et de sa volumétrie, afin de s'intégrer dans l'environnement et la nature de Hergla.\n\nLa forme de base du projet s'inspire d'un grand poisson, sur lequel se développent plusieurs volumes : c'est l'un des concepts principaux du projet.",
         "en": "The programme calls for a wide range of activities: residential, leisure and entertainment. Organic architecture drives its expression, through the sculptural form of parts of the outer envelope and the rhythm of its structure and massing, so that it blends into the setting and nature of Hergla.\n\nThe basic form of the project is inspired by a large fish, on which several volumes unfold: this is one of the project's main concepts.",
@@ -2841,7 +2842,7 @@
       "annee": 2026,
       "annee_affichee": "",
       "categorie": "pub",
-      "vedette": 2,
+      "vedette": 3,
       "titre": {
         "fr": "Réaménagement du lycée de Hammam Sousse (1ère tranche)",
         "en": "Redevelopment of Hammam Sousse secondary school (phase 1)",
@@ -2915,7 +2916,7 @@
       "annee": 2026,
       "annee_affichee": "",
       "categorie": "eco",
-      "vedette": 3,
+      "vedette": 4,
       "titre": {
         "fr": "Centre administratif à Enfidha",
         "en": "Administrative centre in Enfidha",
@@ -2972,7 +2973,7 @@
       "annee": 2026,
       "annee_affichee": "",
       "categorie": "loi",
-      "vedette": 4,
+      "vedette": 5,
       "titre": {
         "fr": "Réhabilitation de l'hôtel Om Elkhir",
         "en": "Refurbishment of the Om Elkhir hotel",
@@ -3113,7 +3114,7 @@
       "annee": 2026,
       "annee_affichee": "",
       "categorie": "hab",
-      "vedette": 5,
+      "vedette": 6,
       "titre": {
         "fr": "Immeuble R+3 « Paris Building »",
         "en": "Four-storey building “Paris Building”",

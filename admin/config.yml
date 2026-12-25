@@ -48,7 +48,7 @@ collections:
                   - {label: "Hôtellerie et loisirs", value: loi}
                   - {label: "Équipements économiques", value: eco}
                   - {label: "Bioclimatique et environnement", value: bio}
-              - {label: "Projet phare (1 à 6 = position dans le carrousel, 0 = non)", name: vedette, widget: number, value_type: int, default: 0, min: 0, max: 6, required: false}
+              - {label: "Projet phare (1 à 12 = position dans le carrousel, 0 = non)", name: vedette, widget: number, value_type: int, default: 0, min: 0, max: 12, required: false}
               - label: "Lieu"
                 name: lieu
                 widget: object
